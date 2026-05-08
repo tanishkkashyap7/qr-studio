@@ -1,69 +1,89 @@
-````md id="44m9kl"
-# QR Studio
+# 🔳 QR Code Generator
 
-QR Studio is a modern QR Code Generator built using Flask and Python that allows users to create customized QR codes with logo support and downloadable PNG output.
+<p align="center">
+  <img src="assets/banner.png" alt="QR Generator Banner" width="100%">
+</p>
 
----
+<h3 align="center">
+Fast & Simple QR Code Generator using Python and Flask
+</h3>
 
-## Features
-
-- Generate QR codes instantly
-- Upload custom logo or image
-- Custom foreground and background colors
-- Download generated QR as PNG
-- Responsive modern UI
-- Drag and drop image upload
-- Error handling for unsupported files
+<p align="center">
+A lightweight web application that generates QR codes instantly from text, links, or custom input using Python and Flask.
+</p>
 
 ---
 
-## Tech Stack
+## 🚀 Features
 
-- Python
-- Flask
-- Pillow
-- qrcode
+- ⚡ Instant QR code generation
+- 🔗 Convert URLs, text, or custom input into QR codes
+- 💾 Download generated QR codes
+- 🎨 Clean and responsive UI
+- 🐍 Python Flask backend
+- 📱 Mobile-friendly interface
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
 - HTML
 - CSS
 - JavaScript
 
+### Backend
+- Python
+- Flask
+
+### Libraries
+- qrcode
+- Pillow
+
+### Tools
+- Git & GitHub
+- VS Code
+
 ---
 
-## Installation
-
-Clone the repository:
+## 📂 Project Structure
 
 ```bash
-git clone https://github.com/yourusername/qr-studio.git
-````
-
-Move into the project folder:
-
-```bash
-cd qr-studio
+qr-code-generator/
+│
+├── static/
+├── templates/
+├── app.py
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
-Create virtual environment:
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
 
 ```bash
-python -m venv venv
+git clone https://github.com/tanishkkashyap7/qr-code-generator.git
 ```
 
-Activate virtual environment:
-
-### Windows
+### 2️⃣ Navigate to Project Folder
 
 ```bash
-venv\Scripts\activate
+cd qr-code-generator
 ```
 
-Install dependencies:
+### 3️⃣ Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the application:
+---
+
+## ▶️ Run the Application
 
 ```bash
 python app.py
@@ -71,43 +91,62 @@ python app.py
 
 ---
 
-## Project Structure
+## 🌐 Open in Browser
 
-```text
-qr-studio/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── uploads/
-├── static/
-│   └── generated/
+```bash
+http://127.0.0.1:5000
 ```
 
 ---
 
-## Screenshots
 
-Add your project screenshots here.
+
+## 🎯 Use Cases
+
+- Website links
+- Contact sharing
+- Social media links
+- Event registrations
+- Business cards
+- Product information
+
+
+
+
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
 
 ---
 
-## Future Improvements
+## 📜 License
 
-* QR history storage
-* User authentication
-* QR analytics
-* Multiple export formats
-* Dark/light theme toggle
+This project is licensed under the MIT License.
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-Tanishk Kashyap
+### Tanishk Kashyap
 
-GitHub:
-https://github.com/tanishkkashyap7
+- GitHub: https://github.com/tanishkkashyap7
+- LinkedIn: https://www.linkedin.com/in/tanishk-kashyap-573935323
 
-```
-```
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub!
+
+---
+
+<p align="center">
+Built with ❤️ using Python & Flask
+</p>
